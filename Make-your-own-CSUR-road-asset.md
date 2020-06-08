@@ -1,6 +1,6 @@
 This article gives a tutorial about creating custom CSUR road assets for Cities:Skylines. All requires steps are numbered. 
 
-* **You don't need to know anything about 3D modeling, asset making or modding in Cities:Skylines.** Just correctly follow the step and you will be able to make your own road asset.
+* **You don't need to know anything about 3D modeling, asset creation or modding in Cities:Skylines.** Just correctly follow the steps and you will be able to make your own road asset.
 * **You are NOT allowed to publish custom CSUR assets on your behalf**. Due to how the models and textures for CSUR are licensed, any public distribution of CSUR assets must be made by the CSUR development team.
 * In case the same road asset created by yourself is also available on the Workshop, you should not delete your own one because the game regards them as two different assets despite the appearance and functionalities are identical.
 
