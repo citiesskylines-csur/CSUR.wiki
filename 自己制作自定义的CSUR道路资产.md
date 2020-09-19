@@ -9,7 +9,7 @@
 ## 软件需求
 
 1. 您需要使用 **Steam** 版本的《城市：天际线》，CSUR 代码不支持其它平台上的游戏版本。
-2. 下载并安装 [Blender](https://www.blender.org/download/)，确保 Blender 版本号为 **2.8x**（以2.8开头的版本）
+2. 下载并安装 [Blender](https://www.blender.org/download/)，确保 Blender 版本号为 **2.8x/2.9x**（以2.8或2.9开头的版本）
 3. 将Blender的安装路径（例如`C:\Program Files\Blender Foundation\Blender 2.83`）加入系统的 `PATH` 环境变量（可参考[此链接](https://jingyan.baidu.com/article/8ebacdf02d3c2949f65cd5d0.html)。设置完成后，打开一个 Powershell 窗口，输入`blender`后回车，如果Blender程序被打开说明设置成功。
 
 ## 安装CSUR软件
