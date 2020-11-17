@@ -16,7 +16,7 @@ Use landscaping tools to lower the terrain under the road surface, or slightly r
 CSUR roads published on Steam Workshop are able to connect to all other roads not in the large road category without model glitches. Note that only centered CSUR modules are capable of creating intersections.
 
 ### Why don’t I have textures on the roads and they are only green and black?
-CSUR Loader needs to be enabled in the Content Manager in order to display textures on CSUR roads. If you do have CSUR Loader enabled but still don’t see the textures, try unsubscribing and resubscribing to CSUR Loader to force a fresh download.
+CSUR Loader needs to be enabled in the Content Manager in order to display textures on CSUR roads. If you do have CSUR Loader enabled but still don’t see the textures, (1) double check "CSURTextureContainer.crp" is enabled in the **assets** panel of Content Manager and (2) try unsubscribing and resubscribing to CSUR Loader to force a fresh download.
 
 ### Why am I always getting the “space already occupied” error?
 Turn on Road Anarchy when you are building non-centered CSUR modules.
